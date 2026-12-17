@@ -1,3 +1,4 @@
+Veri çekme kaynağı: borsapy (https://github.com/saidsurucu/borsapy)
 
 # YeşilEkran-borsapy
 
