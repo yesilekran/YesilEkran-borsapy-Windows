@@ -1,3 +1,5 @@
+TradingView alternatifi: Borsa İstanbul için canlı veri, gelişmiş grafikler ve indikatör tarayıcı. BIST hisselerini takip edin, indikatörlerinizi çalıştırın, te
+
 Veri çekme kaynağı: borsapy (https://github.com/saidsurucu/borsapy)
 
 # YeşilEkran-borsapy
